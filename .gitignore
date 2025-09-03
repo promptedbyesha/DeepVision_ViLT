@@ -1,0 +1,12 @@
+train2017/
+val2017/
+annotations/
+__pycache__/
+*.ipynb_checkpoints
+*.pth
+*.pt
+*.jpg
+*.jpeg
+*.png
+*.npz
+*.npy
