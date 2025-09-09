@@ -48,7 +48,5 @@ Run the cells interactively to test inference and visualization.
 - Expanding to additional multimodal tasks like caption generation.
 - Adding advanced visualization tools for deeper interpretability.
 
----
 
-Feel free to raise issues or contribute to extend this foundational implementation!
 
